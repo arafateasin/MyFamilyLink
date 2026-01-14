@@ -1,101 +1,281 @@
-# MyFamilyLink
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=50&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=MyFamilyLink;Privacy+First+Aid;Built+for+Malaysia+🇲🇾" alt="MyFamilyLink Typing SVG" />
+</h1>
 
 <div align="center">
 
-![MyFamilyLink Logo](https://via.placeholder.com/150x150/3B82F6/FFFFFF?text=MY)
+<img src="https://via.placeholder.com/150x150/3B82F6/FFFFFF?text=MY" alt="MyFamilyLink Logo" style="border-radius: 50%; box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);">
 
-### Tap-to-Verify Eligibility & Privacy-Preserving Aid Distribution Engine
+### 🚀 Tap-to-Verify Eligibility & Privacy-Preserving Aid Distribution Engine
 
-**Unified Family Identity & Aid Management for Malaysia**
+<h3>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=F97316&center=true&vCenter=true&width=800&lines=Unified+Family+Identity+%26+Aid+Management;Zero-Knowledge+Proof+Technology;Instant+MyKad+Verification;Built+for+Every+Malaysian" alt="Subtitle Typing SVG" />
+</h3>
 
 🏆 **GodamLah2.0 Hackathon Project** 🏆
 
-Built by **BlockNexa Labs**
+**Built by BlockNexa Labs**
 
-[![GodamLah2.0](https://img.shields.io/badge/GodamLah-2.0-orange)](https://godam.my)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![React](https://img.shields.io/badge/React-18-blue)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue)](https://www.typescriptlang.org/)
-[![Zero-Knowledge](https://img.shields.io/badge/ZK-Proofs-purple)](https://en.wikipedia.org/wiki/Zero-knowledge_proof)
+<p align="center">
+  <a href="https://godam.my">
+    <img src="https://img.shields.io/badge/GodamLah-2.0-orange?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTIgMkw0IDdWMTFDNCAxNi41NSA3LjgzIDIxLjc0IDEyIDIzQzE2LjE3IDIxLjc0IDIwIDE2LjU1IDIwIDExVjdMMTIgMloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=" alt="GodamLah2.0">
+  </a>
+  <a href="https://opensource.org/licenses/MIT">
+    <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React">
+  </a>
+  <a href="https://www.typescriptlang.org/">
+    <img src="https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  </a>
+  <a href="https://nodejs.org/">
+    <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://img.shields.io/badge/PostgreSQL-14+-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Zero-knowledge_proof">
+    <img src="https://img.shields.io/badge/ZK-Proofs-8B5CF6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTIgMkw0IDdWMTFDNCAxNi41NSA3LjgzIDIxLjc0IDEyIDIzQzE2LjE3IDIxLjc0IDIwIDE2LjU1IDIwIDExVjdMMTIgMloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=" alt="Zero-Knowledge">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub stars">
+  <img src="https://img.shields.io/github/forks/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub forks">
+  <img src="https://img.shields.io/github/watchers/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub watchers">
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=150&section=header&text=Privacy%20First%20•%20Citizen%20Centric&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35" alt="Header Wave" width="100%">
+</p>
 
 </div>
 
----
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</p>
 
 ## 📋 Table of Contents
 
-- [Overview](#overview)
-- [The Problem](#-the-problem)
-- [Our Solution](#-our-solution)
-- [System Architecture](#-system-architecture)
-- [Key Features](#-key-features)
-- [Screenshots](#-screenshots)
-- [Tech Stack](#-tech-stack)
-- [Getting Started](#-getting-started)
-- [Demo Script](#-demo-script)
-- [Roadmap](#-roadmap)
-- [Team](#-team)
-- [Contributing](#-contributing)
-- [License](#-license)
+<details open>
+<summary><b>Click to Expand/Collapse</b></summary>
 
----
+- [✨ Overview](#overview)
+- [🧩 The Problem](#-the-problem)
+- [🚀 Our Solution](#-our-solution)
+- [🔄 System Architecture](#-system-architecture)
+- [💎 Key Features](#-key-features)
+- [📱 Screenshots](#-screenshots)
+- [🛠 Tech Stack](#-tech-stack)
+- [🚀 Getting Started](#-getting-started)
+- [🎥 Demo Script](#-demo-script)
+- [🗺️ Roadmap](#-roadmap)
+- [👥 Team](#-team)
+- [🤝 Contributing](#-contributing)
+- [👨‍💻 Contributors](#-contributors)
+- [📄 License](#-license)
 
-## Overview
+</details>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</p>
+
+## ✨ Overview
+
+<div align="center">
+
+```ascii
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║   🪪 TAP → 🔐 VERIFY → ✅ APPROVE → 💰 DISTRIBUTE                      ║
+║                                                                      ║
+║              Privacy Preserved • Zero Knowledge • Instant            ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+```
+
+</div>
 
 **MyFamilyLink** is Malaysia's first **privacy-preserving aid distribution engine** that uses **Zero-Knowledge Proofs (ZKP)** and **NFC-enabled MyKad verification** to instantly verify citizen eligibility for government assistance programs without exposing sensitive financial data.
 
-### Why MyFamilyLink?
+<table>
+<tr>
+<td width="50%">
 
-- ✅ **Instant Verification** - Tap MyKad, get results in seconds
-- 🔒 **Privacy First** - No income data ever leaves secure boundaries
-- 🎯 **One Platform, All Programs** - STR, subsidies, education, health support
-- 🚀 **Auto Distribution** - Funds directly to bank/e-wallet
-- 📊 **Transparent Dashboard** - Citizens see exactly what they qualify for
+### 🎯 Why MyFamilyLink?
 
----
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" /> **Instant Verification**
+
+> Tap MyKad, get results in seconds
+
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" /> **Privacy First**
+
+> No income data ever leaves secure boundaries
+
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" /> **One Platform, All Programs**
+
+> STR, subsidies, education, health support
+
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" /> **Auto Distribution**
+
+> Funds directly to bank/e-wallet
+
+<img src="https://user-images.githubusercontent.com/74038190/216122041-518ac897-8d92-4c6b-9b3f-ca01dcaf38ee.png" width="20" /> **Transparent Dashboard**
+
+> Citizens see exactly what they qualify for
+
+</td>
+<td width="50%">
+
+### 🎨 Visual Flow
+
+```mermaid
+graph LR
+    A[👤 Citizen] -->|Tap MyKad| B[📱 App]
+    B -->|Encrypted Request| C[🔐 Backend]
+    C -->|ZK Proof| D[✅ Eligibility]
+    D -->|Auto Approve| E[💰 Distribution]
+    E -->|Bank/eWallet| A
+
+    style A fill:#3B82F6,color:#fff
+    style B fill:#10B981,color:#fff
+    style C fill:#8B5CF6,color:#fff
+    style D fill:#F59E0B,color:#fff
+    style E fill:#EF4444,color:#fff
+```
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</p>
 
 ## 🧩 The Problem
 
-Malaysia's bantuan and subsidy ecosystem faces critical challenges that affect millions of citizens:
+<div align="center">
 
-### Citizen Pain Points
+### 🚨 Malaysia's bantuan and subsidy ecosystem faces critical challenges 🚨
 
-| Challenge | Impact |
-|-----------|--------|
-| 📄 **Repeated Documentation** | Citizens must submit salary slips, bank statements, and household info for every program |
-| ⏱️ **Long Waiting Times** | Approval processes take weeks or months |
-| 🔄 **Data Redundancy** | Multiple agencies request the same information repeatedly |
-| 👴 **High Friction** | Especially difficult for elderly, rural communities, and B40 families |
+<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
 
-### Government Pain Points
+</div>
 
-| Challenge | Impact |
-|-----------|--------|
-| 💰 **Income Mismatch** | Incorrect B40/M40/T20 classification leads to misallocated aid |
-| 🚨 **Fraud & Leakage** | Bantuan programs vulnerable to abuse |
-| 🐌 **Manual Verification** | Delays in processing legitimate claims |
-| 🔓 **Data Exposure Risks** | Sensitive information shared between agencies |
-| 🎯 **No Universal Engine** | Each program builds its own verification system |
+<table>
+<tr>
+<td width="50%">
 
-### Root Cause
+### 😰 Citizen Pain Points
 
-> **Every program re-verifies eligibility and requires raw financial data, creating friction, delays, and privacy risks.**
+| Challenge                     | Impact                                                                                       |
+| ----------------------------- | -------------------------------------------------------------------------------------------- |
+| 📄 **Repeated Documentation** | Citizens must submit salary slips, bank statements, and household info for **every program** |
+| ⏱️ **Long Waiting Times**     | Approval processes take **weeks or months**                                                  |
+| 🔄 **Data Redundancy**        | Multiple agencies request the **same information repeatedly**                                |
+| 👴 **High Friction**          | Especially difficult for **elderly, rural communities, and B40 families**                    |
 
----
+</td>
+<td width="50%">
+
+### 😤 Government Pain Points
+
+| Challenge                  | Impact                                                             |
+| -------------------------- | ------------------------------------------------------------------ |
+| 💰 **Income Mismatch**     | Incorrect B40/M40/T20 classification leads to **misallocated aid** |
+| 🚨 **Fraud & Leakage**     | Bantuan programs vulnerable to **abuse**                           |
+| 🐌 **Manual Verification** | Delays in processing **legitimate claims**                         |
+| 🔓 **Data Exposure Risks** | Sensitive information **shared between agencies**                  |
+| 🎯 **No Universal Engine** | Each program builds **its own verification system**                |
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🎯 Root Cause
+
+> <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="30" /> **Every program re-verifies eligibility and requires raw financial data, creating friction, delays, and privacy risks.** <img src="https://user-images.githubusercontent.com/74038190/216122069-5b8169d7-1d8e-4a13-b245-a8e4176c99f8.png" width="30" />
+
+</div>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</p>
 
 ## 🚀 Our Solution
 
-MyFamilyLink transforms aid distribution through four key innovations:
+<div align="center">
 
-### 1️⃣ Zero-Knowledge Proofs (ZKP)
+### 🎯 MyFamilyLink transforms aid distribution through four key innovations 🎯
+
+<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="400">
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+### 1️⃣ 🔐 Zero-Knowledge Proofs (ZKP)
 
 Government agencies can **verify eligibility without knowing income** or seeing any private financial data.
 
-**Example:**
+```diff
+- Traditional System
+Government: "Show me your salary slip (RM 3,200)"
+❌ Privacy Lost
+
++ MyFamilyLink ZKP
+Government: "Prove your income is below RM 4,850"
+✅ Proven (without revealing RM 3,200)
+✅ Privacy Preserved
 ```
-Traditional System: "Show me your salary slip (RM 3,200)"
-MyFamilyLink ZKP: "Prove your income is below RM 4,850" ✓ [Verified without revealing actual amount]
-```
+
+### 2️⃣ 🪪 Tap-to-Verify MyKad
+
+Citizens simply tap their **MyKad (NFC)** for instant eligibility results:
+
+- ✅ **Eligible** - Automatically qualified for aid
+- ❌ **Not Eligible** - Clear explanation provided
+- 🟡 **Needs Review** - Manual verification required
+
+</td>
+<td width="50%">
+
+### 3️⃣ 🎯 Unified Eligibility Layer
+
+One verification engine for all government programs:
+
+- 💵 **STR (Sumbangan Tunai Rahmah)**
+- ⛽ **Fuel Subsidy Programs**
+- 🎓 **Education Scholarships**
+- 🏥 **Health Support**
+- 🌊 **Disaster Relief**
+- 💻 **Youth & Digital Programs**
+
+### 4️⃣ 🚀 Auto-Distribution
+
+Approved funds are **automatically distributed** to:
+
+- 🏦 Bank accounts (via JomPay/FPX)
+- 📱 E-wallets (Touch 'n Go, GrabPay)
+- 💳 Subsidy wallets (MySalam, etc.)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+### 🎊 Privacy preserved. Zero financial data exposed. 🎊
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+
+</div>
 
 ### 2️⃣ Tap-to-Verify MyKad
 
@@ -132,7 +312,6 @@ Approved funds are **automatically distributed** to:
 
 ![MyFamilyLink System Architecture](images/Flowchart.png)
 
-
 ### Data Flow Sequence
 
 1. **Authentication** - Citizen taps MyKad (NFC)
@@ -150,25 +329,25 @@ Approved funds are **automatically distributed** to:
 
 ### For Citizens
 
-| Feature | Description |
-|---------|-------------|
-| 🪪 **NFC MyKad Verification** | Tap and verify in 5-10 seconds |
-| 📊 **Transparent Dashboard** | See all eligible aids and usage tracking |
-| 🔔 **Real-time Notifications** | Get notified when aids are approved/distributed |
-| 👨‍👩‍👧‍👦 **Family View** | Household head can view all family members |
-| 💰 **Aid Breakdown** | Clear visualization of remaining quotas |
-| 🏦 **Multiple Payment Options** | Bank transfer, e-wallet, or QR collection |
+| Feature                         | Description                                     |
+| ------------------------------- | ----------------------------------------------- |
+| 🪪 **NFC MyKad Verification**   | Tap and verify in 5-10 seconds                  |
+| 📊 **Transparent Dashboard**    | See all eligible aids and usage tracking        |
+| 🔔 **Real-time Notifications**  | Get notified when aids are approved/distributed |
+| 👨‍👩‍👧‍👦 **Family View**              | Household head can view all family members      |
+| 💰 **Aid Breakdown**            | Clear visualization of remaining quotas         |
+| 🏦 **Multiple Payment Options** | Bank transfer, e-wallet, or QR collection       |
 
 ### For Government Administrators
 
-| Feature | Description |
-|---------|-------------|
-| 📈 **Analytics Dashboard** | Track applications, approvals, rejections in real-time |
-| ⚡ **Instant Verification** | No manual document checking required |
-| 🎯 **Fraud Detection** | ZKP prevents double claims and identity fraud |
-| 📋 **Audit Trail** | Complete transparency for compliance |
-| 💼 **Multi-Program Support** | Manage all bantuan schemes from one panel |
-| 🔍 **Search & Filter** | Find applications by NRIC, name, or status |
+| Feature                      | Description                                            |
+| ---------------------------- | ------------------------------------------------------ |
+| 📈 **Analytics Dashboard**   | Track applications, approvals, rejections in real-time |
+| ⚡ **Instant Verification**  | No manual document checking required                   |
+| 🎯 **Fraud Detection**       | ZKP prevents double claims and identity fraud          |
+| 📋 **Audit Trail**           | Complete transparency for compliance                   |
+| 💼 **Multi-Program Support** | Manage all bantuan schemes from one panel              |
+| 🔍 **Search & Filter**       | Find applications by NRIC, name, or status             |
 
 ### Technical Features
 
@@ -189,6 +368,7 @@ Approved funds are **automatically distributed** to:
 <img src="images/MyKad.png" width="600" alt="Scan MyKad Screen">
 
 **Simple tap-to-verify interface** - Citizens place their MyKad on the NFC reader to begin verification. Alternative fingerprint and MySejahtera options available.
+
 </div>
 
 ---
@@ -199,12 +379,14 @@ Approved funds are **automatically distributed** to:
 <img src="images/Eligibility.png" width="600" alt="Eligibility Result Screen">
 
 **Instant eligibility determination** - Citizens immediately see which aids they qualify for:
+
 - ✅ **Subsidy** - Eligible
-- ✅ **Scholarship** - Eligible  
+- ✅ **Scholarship** - Eligible
 - ✅ **Welfare** - Eligible
 - ❌ **Health Support** - Not Eligible (with explanation)
 
 Income classification (B40/M40/T20) shown with household details.
+
 </div>
 
 ---
@@ -215,6 +397,7 @@ Income classification (B40/M40/T20) shown with household details.
 <img src="images/Family.png" width="600" alt="Family Dashboard">
 
 **Comprehensive household view** showing:
+
 - 📊 Household classification (B40)
 - 👥 Number of family members
 - 💰 Active aids with usage tracking
@@ -230,6 +413,7 @@ Income classification (B40/M40/T20) shown with household details.
 <img src="images/Admin.png" width="600" alt="Admin Panel">
 
 **Government administrator dashboard** featuring:
+
 - 📊 Real-time statistics (Pending, Approved, Rejected, Distributed)
 - 🔍 Search and filter capabilities
 - ✅ One-click approve/reject workflow
@@ -245,11 +429,13 @@ Income classification (B40/M40/T20) shown with household details.
 <img src="images/Distribution.png" width="600" alt="Distribution Method Selection">
 
 **Flexible disbursement options** for approved aids:
+
 - 🏦 **Bank Transfer** (Recommended) - Direct deposit to registered account
 - 📱 **eWallet** - Touch 'n Go, GrabPay transfer
 - 📍 **In-app Claim QR** - Collection at designated centers
 
 Application status tracking: Submitted → Verified → Approved → Distributed
+
 </div>
 
 ---
@@ -258,57 +444,57 @@ Application status tracking: Submitted → Verified → Approved → Distributed
 
 ### Frontend
 
-| Technology | Purpose |
-|------------|---------|
-| **Next.js 15** | React framework with App Router |
-| **TypeScript** | Type-safe development |
-| **Tailwind CSS** | Utility-first styling |
-| **ShadCN UI** | Government-grade UI components |
-| **Framer Motion** | Smooth animations |
-| **Web NFC API** | MyKad NFC reading |
-| **React Query** | Server state management |
+| Technology        | Purpose                         |
+| ----------------- | ------------------------------- |
+| **Next.js 15**    | React framework with App Router |
+| **TypeScript**    | Type-safe development           |
+| **Tailwind CSS**  | Utility-first styling           |
+| **ShadCN UI**     | Government-grade UI components  |
+| **Framer Motion** | Smooth animations               |
+| **Web NFC API**   | MyKad NFC reading               |
+| **React Query**   | Server state management         |
 
 ### Backend
 
-| Technology | Purpose |
-|------------|---------|
-| **Node.js** | Runtime environment |
-| **Express.js** | REST API framework |
-| **PostgreSQL** | Primary database |
-| **Prisma ORM** | Type-safe database client |
-| **Redis** | Caching & session management |
-| **WebSocket** | Real-time notifications |
+| Technology     | Purpose                      |
+| -------------- | ---------------------------- |
+| **Node.js**    | Runtime environment          |
+| **Express.js** | REST API framework           |
+| **PostgreSQL** | Primary database             |
+| **Prisma ORM** | Type-safe database client    |
+| **Redis**      | Caching & session management |
+| **WebSocket**  | Real-time notifications      |
 
 ### Zero-Knowledge & Cryptography
 
-| Technology | Purpose |
-|------------|---------|
-| **Circom / Noir** | ZK circuit development |
-| **SnarkJS** | ZK proof generation & verification |
-| **Poseidon Hash** | ZK-friendly hashing |
-| **Merkle Trees** | Commitment scheme |
-| **EdDSA Signatures** | Digital signature verification |
+| Technology           | Purpose                            |
+| -------------------- | ---------------------------------- |
+| **Circom / Noir**    | ZK circuit development             |
+| **SnarkJS**          | ZK proof generation & verification |
+| **Poseidon Hash**    | ZK-friendly hashing                |
+| **Merkle Trees**     | Commitment scheme                  |
+| **EdDSA Signatures** | Digital signature verification     |
 
 ### Identity & Integration
 
-| Component | Description |
-|-----------|-------------|
-| **MyKad NFC** | National ID card verification |
-| **LHDN API (Mocked)** | Income range verification |
-| **e-Kasih API (Mocked)** | Welfare status database |
-| **JKM API (Mocked)** | Social welfare integration |
-| **NRD Database (Mocked)** | Household information |
-| **FPX/JomPay Gateway** | Bank transfer integration |
+| Component                 | Description                   |
+| ------------------------- | ----------------------------- |
+| **MyKad NFC**             | National ID card verification |
+| **LHDN API (Mocked)**     | Income range verification     |
+| **e-Kasih API (Mocked)**  | Welfare status database       |
+| **JKM API (Mocked)**      | Social welfare integration    |
+| **NRD Database (Mocked)** | Household information         |
+| **FPX/JomPay Gateway**    | Bank transfer integration     |
 
 ### DevOps & Deployment
 
-| Technology | Purpose |
-|------------|---------|
-| **Docker** | Containerization |
-| **Vercel** | Frontend hosting |
-| **Railway / AWS** | Backend hosting |
-| **GitHub Actions** | CI/CD pipeline |
-| **Cloudflare** | CDN & DDoS protection |
+| Technology         | Purpose               |
+| ------------------ | --------------------- |
+| **Docker**         | Containerization      |
+| **Vercel**         | Frontend hosting      |
+| **Railway / AWS**  | Backend hosting       |
+| **GitHub Actions** | CI/CD pipeline        |
+| **Cloudflare**     | CDN & DDoS protection |
 
 ---
 
@@ -347,6 +533,7 @@ npm install
 Create `.env` files in both `frontend` and `backend` directories:
 
 **Backend `.env`:**
+
 ```env
 DATABASE_URL=postgresql://user:password@localhost:5432/myfamilylink
 REDIS_URL=redis://localhost:6379
@@ -357,6 +544,7 @@ NRD_API_URL=http://localhost:3001/mock/nrd
 ```
 
 **Frontend `.env.local`:**
+
 ```env
 NEXT_PUBLIC_API_URL=http://localhost:3000/api
 NEXT_PUBLIC_WS_URL=ws://localhost:3000
@@ -405,6 +593,7 @@ docker-compose up -d
 ### 2️⃣ Tap-to-Verify Demo (30 seconds)
 
 **Demo Steps:**
+
 1. Open the MyFamilyLink app
 2. Show "Tap your MyKad to begin" screen
 3. Tap MyKad on phone (NFC)
@@ -418,6 +607,7 @@ docker-compose up -d
 ### 3️⃣ Zero-Knowledge Proof Explanation (20 seconds)
 
 **Visual Animation:**
+
 ```
 Traditional System:
 Government: "What is your income?"
@@ -433,6 +623,7 @@ Citizen: "✓ Proven (without revealing RM 3,200)" ✅ Privacy Preserved
 ### 4️⃣ Dashboard View (20 seconds)
 
 **Show:**
+
 - Breakdown of eligible subsidies (RM amounts, percentages used)
 - Transparent explanation of why certain aids were approved/denied
 - Household link view (family members)
@@ -442,15 +633,17 @@ Citizen: "✓ Proven (without revealing RM 3,200)" ✅ Privacy Preserved
 ### 5️⃣ Auto Distribution (20 seconds)
 
 **Mock Transfer Animation:**
+
 1. Show approved aid: "STR Cash Aid - RM 2,500"
 2. Select distribution method: "Bank Transfer"
-3. Confirmation: "Funds deposited to Maybank ****4567"
+3. Confirmation: "Funds deposited to Maybank \*\*\*\*4567"
 
 > "Aid is **automatically disbursed** to their verified bank or e-wallet. No queues, no paperwork."
 
 ### 6️⃣ Admin Panel Overview (20 seconds)
 
 **Show:**
+
 - Real-time statistics (156 pending, 2,847 approved)
 - Approve/Reject workflow
 - Audit trail and activity logs
@@ -460,8 +653,6 @@ Citizen: "✓ Proven (without revealing RM 3,200)" ✅ Privacy Preserved
 ### 7️⃣ Closing (10 seconds)
 
 > "Built by **BlockNexa Labs**, MyFamilyLink brings **fairness, transparency, and privacy** to Malaysia's bantuan ecosystem. Rakyat wins. Government wins. Malaysia wins."
-
-
 
 ## 🤝 Contributing
 
@@ -539,10 +730,25 @@ This project was built for the **GodamLah2.0 Hackathon** by a passionate team of
 
 ### Roles & Contributions
 
-- **Md Samsuzzoha Mondal** - Full Stack Development, ZKP Implementation
-- **Easin Arafat** - Backend Architecture, Database Design
-- **Youssef Mabrouk** - UI/UX Design
-- **Muhammad Affan** - System Architecture, Integration & Testing
+<div align="center">
+
+| Team Member              | Role                 | Contributions                                                                                                                                                                  |
+| ------------------------ | -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Md Samsuzzoha Mondal** | Backend Developer    | • Backend API development for Admin Portal<br>• Backend API development for Citizen Portal<br>• Zero-Knowledge Proof implementation<br>• Database schema design & optimization |
+| **Easin Arafat**         | Full Stack Developer | • Complete Backend Architecture<br>• Authentication & Authorization system<br>• Database Design & Migration scripts<br>• API Integration & Testing                             |
+| **Youssef Mabrouk**      | UI/UX Designer       | • Interface Design & Prototyping<br>• User Experience optimization<br>• Design system creation                                                                                 |
+| **Muhammad Affan**       | System Architect     | • System Architecture Design<br>• Integration & Testing<br>• Security implementation                                                                                           |
+
+</div>
+
+#### 🎯 Special Contributions
+
+**Md Samsuzzoha Mondal** played a crucial role in developing the core backend functionality for both the **Admin Portal** and **Citizen Portal**, including:
+
+- RESTful API endpoints for family management and aid distribution
+- Zero-Knowledge Proof system for privacy-preserving verification
+- Database optimization and query performance tuning
+- Secure authentication middleware and authorization logic
 
 ---
 
