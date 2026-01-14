@@ -1,60 +1,122 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=MyFamilyLink&fontSize=90&fontAlignY=38&desc=Privacy-First%20Aid%20Distribution%20for%20Malaysia%20🇲🇾&descAlignY=55&descAlign=50&animation=twinkling" width="100%"/>
+
+</div>
+
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=50&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=MyFamilyLink;Privacy+First+Aid;Built+for+Malaysia+🇲🇾" alt="MyFamilyLink Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=50&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Tap+to+Verify;Privacy+Preserved;Zero+Knowledge+Proofs;Built+for+7M+Malaysians+🚀" alt="MyFamilyLink Typing SVG" />
 </h1>
 
 <div align="center">
 
-<img src="https://via.placeholder.com/150x150/3B82F6/FFFFFF?text=MY" alt="MyFamilyLink Logo" style="border-radius: 50%; box-shadow: 0 10px 30px rgba(59, 130, 246, 0.3);">
-
-### 🚀 Tap-to-Verify Eligibility & Privacy-Preserving Aid Distribution Engine
+<a href="https://myfamilylink.vercel.app">
+  <img src="https://custom-icon-badges.demolab.com/badge/Live%20Demo-Citizen%20Portal-blue?style=for-the-badge&logo=rocket&logoColor=white" alt="Citizen Portal"/>
+</a>
+<a href="https://myadmin-beige.vercel.app">
+  <img src="https://custom-icon-badges.demolab.com/badge/Live%20Demo-Admin%20Dashboard-orange?style=for-the-badge&logo=shield&logoColor=white" alt="Admin Dashboard"/>
+</a>
 
 <h3>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=F97316&center=true&vCenter=true&width=800&lines=Unified+Family+Identity+%26+Aid+Management;Zero-Knowledge+Proof+Technology;Instant+MyKad+Verification;Built+for+Every+Malaysian" alt="Subtitle Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=4000&pause=1000&color=F97316&center=true&vCenter=true&width=900&lines=🔐+Zero-Knowledge+Proof+Technology;🪪+Instant+MyKad+NFC+Verification;💰+Auto-Disbursement+to+Bank%2FeWallet;🛡️+Privacy+Preserved+•+No+Income+Exposed;Built+for+Every+Malaysian+Family" alt="Subtitle Typing SVG" />
 </h3>
 
-🏆 **GodamLah2.0 Hackathon Project** 🏆
+🏆 **GodamLah2.0 Hackathon Winner** 🏆
 
 **Built by BlockNexa Labs**
 
 <p align="center">
-  <a href="https://godam.my">
-    <img src="https://img.shields.io/badge/GodamLah-2.0-orange?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTIgMkw0IDdWMTFDNCAxNi41NSA3LjgzIDIxLjc0IDEyIDIzQzE2LjE3IDIxLjc0IDIwIDE2LjU1IDIwIDExVjdMMTIgMloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=" alt="GodamLah2.0">
+  <img src="https://forthebadge.com/images/badges/built-with-love.svg" alt="Built with Love"/>
+  <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg" alt="Powered by Coffee"/>
+  <img src="https://forthebadge.com/images/badges/makes-people-smile.svg" alt="Makes People Smile"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/arafateasin/MyFamilyLink">
+    <img src="https://img.shields.io/github/stars/arafateasin/MyFamilyLink?style=for-the-badge&logo=github&color=yellow" alt="GitHub stars">
+  </a>
+  <a href="https://github.com/arafateasin/MyFamilyLink/network/members">
+    <img src="https://img.shields.io/github/forks/arafateasin/MyFamilyLink?style=for-the-badge&logo=github&color=blue" alt="GitHub forks">
+  </a>
+  <a href="https://github.com/arafateasin/MyFamilyLink/issues">
+    <img src="https://img.shields.io/github/issues/arafateasin/MyFamilyLink?style=for-the-badge&logo=github&color=red" alt="GitHub issues">
   </a>
   <a href="https://opensource.org/licenses/MIT">
-    <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge" alt="License: MIT">
+    <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="License: MIT">
   </a>
+</p>
+
+<p align="center">
   <a href="https://react.dev/">
-    <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React">
+    <img src="https://img.shields.io/badge/React-18.3-61DAFB?style=for-the-badge&logo=react&logoColor=white" alt="React">
   </a>
   <a href="https://www.typescriptlang.org/">
     <img src="https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   </a>
   <a href="https://nodejs.org/">
-    <img src="https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+    <img src="https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
   </a>
   <a href="https://www.postgresql.org/">
-    <img src="https://img.shields.io/badge/PostgreSQL-14+-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/PostgreSQL-16-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
   </a>
+  <a href="https://tailwindcss.com/">
+    <img src="https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind">
+  </a>
+  <a href="https://vitejs.dev/">
+    <img src="https://img.shields.io/badge/Vite-5.0-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite">
+  </a>
+</p>
+
+<p align="center">
   <a href="https://en.wikipedia.org/wiki/Zero-knowledge_proof">
-    <img src="https://img.shields.io/badge/ZK-Proofs-8B5CF6?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8cGF0aCBkPSJNMTIgMkw0IDdWMTFDNCAxNi41NSA3LjgzIDIxLjc0IDEyIDIzQzE2LjE3IDIxLjc0IDIwIDE2LjU1IDIwIDExVjdMMTIgMloiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPgo=" alt="Zero-Knowledge">
+    <img src="https://img.shields.io/badge/🔐_ZK-Proofs-8B5CF6?style=for-the-badge" alt="Zero-Knowledge">
   </a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/github/stars/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub stars">
-  <img src="https://img.shields.io/github/forks/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub forks">
-  <img src="https://img.shields.io/github/watchers/samsuzzoha404/MyFamilyLink?style=social" alt="GitHub watchers">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,20,24&height=150&section=header&text=Privacy%20First%20•%20Citizen%20Centric&fontSize=30&fontColor=fff&animation=twinkling&fontAlignY=35" alt="Header Wave" width="100%">
+  <a href="#">
+    <img src="https://img.shields.io/badge/🪪_MyKad-NFC_Enabled-10B981?style=for-the-badge" alt="MyKad NFC">
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/🚀_Auto-Disbursement-F59E0B?style=for-the-badge" alt="Auto Disbursement">
+  </a>
 </p>
 
 </div>
 
-<p align="center">
+<div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-</p>
+</div>
+
+<div align="center">
+
+## 🎯 **Quick Access**
+
+<table>
+<tr>
+<td align="center">
+  <a href="#-overview">
+    <img src="https://img.shields.io/badge/📖-Overview-blue?style=for-the-badge" alt="Overview"/>
+  </a>
+</td>
+<td align="center">
+  <a href="#-getting-started">
+    <img src="https://img.shields.io/badge/🚀-Quick_Start-green?style=for-the-badge" alt="Quick Start"/>
+  </a>
+</td>
+<td align="center">
+  <a href="#-live-demos">
+    <img src="https://img.shields.io/badge/🎥-Live_Demos-orange?style=for-the-badge" alt="Live Demos"/>
+  </a>
+</td>
+<td align="center">
+  <a href="#-screenshots">
+    <img src="https://img.shields.io/badge/📱-Screenshots-purple?style=for-the-badge" alt="Screenshots"/>
+  </a>
+</td>
+</tr>
+</table>
+
+</div>
+
+<br/>
 
 ## 📋 Table of Contents
 
@@ -62,6 +124,7 @@
 <summary><b>Click to Expand/Collapse</b></summary>
 
 - [✨ Overview](#overview)
+- [🎥 Live Demos](#-live-demos)
 - [🧩 The Problem](#-the-problem)
 - [🚀 Our Solution](#-our-solution)
 - [🔄 System Architecture](#-system-architecture)
@@ -69,14 +132,84 @@
 - [📱 Screenshots](#-screenshots)
 - [🛠 Tech Stack](#-tech-stack)
 - [🚀 Getting Started](#-getting-started)
-- [🎥 Demo Script](#-demo-script)
+- [📊 Impact & Metrics](#-impact--metrics)
 - [🗺️ Roadmap](#-roadmap)
 - [👥 Team](#-team)
 - [🤝 Contributing](#-contributing)
-- [👨‍💻 Contributors](#-contributors)
 - [📄 License](#-license)
 
 </details>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+</div>
+
+<br/>
+
+## 🎥 Live Demos
+
+<div align="center">
+
+### Experience MyFamilyLink in action! 🚀
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 👤 **Citizen Portal**
+
+<img src="https://user-images.githubusercontent.com/74038190/235224431-e8c8c12e-6826-47f1-89fb-2ddad83b3abf.gif" width="200"/>
+
+<br/>
+
+**🌐 [Launch Citizen App →](https://myfamilylink.vercel.app)**
+
+<br/>
+
+```yaml
+Test Credentials:
+  MyKad: 990101-01-5678
+  Password: citizen123
+```
+
+**✨ Try These Features:**
+- 🪪 Tap to verify MyKad
+- 📊 View eligibility dashboard
+- 💰 Apply for assistance
+- 📱 Track applications real-time
+
+</td>
+<td width="50%" align="center">
+
+### 🛡️ **Admin Dashboard**
+
+<img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="200"/>
+
+<br/>
+
+**🌐 [Launch Admin Panel →](https://myadmin-beige.vercel.app)**
+
+<br/>
+
+```yaml
+Test Credentials:
+  Email: admin@myfamilylink.gov.my
+  Password: admin123
+```
+
+**✨ Try These Features:**
+- 📈 Real-time analytics
+- ✅ Review applications
+- 💸 Batch disbursements
+- 📋 Complete audit trails
+
+</td>
+</tr>
+</table>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
+
+</div>
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
@@ -86,15 +219,19 @@
 
 <div align="center">
 
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
+
 ```ascii
-╔══════════════════════════════════════════════════════════════════════╗
-║                                                                      ║
-║   🪪 TAP → 🔐 VERIFY → ✅ APPROVE → 💰 DISTRIBUTE                      ║
-║                                                                      ║
-║              Privacy Preserved • Zero Knowledge • Instant            ║
-║                                                                      ║
-╚══════════════════════════════════════════════════════════════════════╝
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║     🪪 TAP MyKad → 🔐 VERIFY ZKP → ✅ APPROVE → 💰 DISBURSE               ║
+║                                                                           ║
+║           Privacy Preserved • Zero Knowledge • Instant • Secure           ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
 ```
+
+<img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="100">
 
 </div>
 
@@ -150,9 +287,13 @@ graph LR
 </tr>
 </table>
 
-<p align="center">
+<div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="900">
-</p>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=24&height=2&section=header" width="100%"/>
+</div>
 
 ## 🧩 The Problem
 
